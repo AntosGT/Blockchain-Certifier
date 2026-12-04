@@ -70,7 +70,7 @@ are trademarks and are not covered by this license — see
 ## Citation
 
 ```
-Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.23512705
+Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.23512705
 ```
 
 See [`CITATION.cff`](CITATION.cff). Author: FAIR Certified researcher

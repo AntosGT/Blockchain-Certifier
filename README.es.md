@@ -74,7 +74,7 @@ ver [`NOTICE`](NOTICE).
 ## Cita
 
 ```
-Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.23512705
+Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.23512705
 ```
 
 Ver [`CITATION.cff`](CITATION.cff). Autor: FAIR Certified researcher

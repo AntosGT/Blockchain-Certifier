@@ -1,6 +1,7 @@
 {
   "title": "PRIMA: proof of existence with Bitcoin timestamps",
-  "description": "PRIMA generates verifiable evidence of existence and integrity for a digital file: a canonical manifest, an OpenTimestamps proof anchored in the Bitcoin blockchain, and a certificate package that can be verified independently, without the platform, years later. Developed following FAIR principles (FAIR4RS). Not an intellectual property registry; does not prove authorship.",
+  "description": "PRIMA generates verifiable evidence of existence and integrity for a digital file: a canonical manifest, an OpenTimestamps proof anchored in the Bitcoin blockchain, and a certificate package that can be verified independently, without the platform, years later. It is not an intellectual property registry and does not prove authorship. Developed following FAIR principles (FAIR4RS): a public JSON Schema for the manifest, an independent verifier script, JSON-LD (schema.org) metadata, a static OpenAPI description of the public API, and a Model Context Protocol (MCP) server with a Claude skill for Claude and other LLM agents. Author: FAIR Certified Researcher Antonio Gagliano, https://fragola.agency",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Gagliano, Antonio",

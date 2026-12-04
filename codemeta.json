@@ -6,9 +6,10 @@
   "identifier": "https://doi.org/10.5281/zenodo.23512705",
   "codeRepository": "https://github.com/AntosGT/Blockchain-Certifier",
   "url": "https://certified.fragola.agency",
-  "softwareVersion": "1.0.0",
+  "softwareVersion": "1.1.0",
   "dateCreated": "2026-09-30",
   "datePublished": "2026-10-19",
+  "dateModified": "2026-12-04",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
   "programmingLanguage": ["Python", "JavaScript"],
   "runtimePlatform": "Python 3.12+",
@@ -42,6 +43,6 @@
   ],
   "referencePublication": {
     "@type": "CreativeWork",
-    "text": "Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.23512705"
+    "text": "Gagliano, Antonio (2026). PRIMA: proof of existence with Bitcoin timestamps (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.23512705"
   }
 }
